@@ -2,7 +2,7 @@ site:
   name: Blogxizi
   site: 'https://blogxizi.site'
   base: '/'
-  trailingSlash: false
+  trailingSlash: true
 
   googleSiteVerificationId: ''
 
